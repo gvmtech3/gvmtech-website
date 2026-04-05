@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GVM Tech – Full Stack & AI Solutions</title>
+  <meta name="description" content="GVM Tech builds scalable full-stack applications and integrates cutting-edge AI solutions for clients and academic purposes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>GVM<span class="logo-accent">Tech</span><span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#why-us" class="nav-link">Why Us</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- Dark Mode Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="toggle-icon sun">☀</span>
+          <span class="toggle-icon moon">◑</span>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <!-- Animated background grid -->
+    <div class="hero-grid"></div>
+    <!-- Floating orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge fade-in delay-1">
+        <span class="badge-dot"></span>
+        Available for Projects
+      </div>
+      <h1 class="hero-title fade-in delay-2">
+        <span class="title-line">GVM</span>
+        <span class="title-line gradient-text">Tech</span>
+      </h1>
+      <p class="hero-tagline fade-in delay-3">
+        Building Scalable Full Stack<br />&amp; AI Solutions
+      </p>
+      <p class="hero-sub fade-in delay-4">
+        From concept to deployment — we craft intelligent, high-performance applications
+        that drive results for clients and academia alike.
+      </p>
+      <div class="hero-cta fade-in delay-5">
+        <a href="#contact" class="btn btn-primary">
+          <span>Contact Us</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#services" class="btn btn-ghost">View Services</a>
+      </div>
+      <!-- Tech pill badges -->
+      <div class="hero-stack fade-in delay-5">
+        <span class="stack-pill">React</span>
+        <span class="stack-pill">Node.js</span>
+        <span class="stack-pill">Django</span>
+        <span class="stack-pill">AI/ML</span>
+        <span class="stack-pill">AWS</span>
+        <span class="stack-pill">MongoDB</span>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label reveal">Who We Are</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-title">A Lean Team of<br /><span class="gradient-text">Full-Stack Engineers</span><br />&amp; AI Specialists</h2>
+          <p>GVM Tech is a freelancing team passionate about building real-world solutions. We partner with startups, businesses, and academic institutions to deliver robust, scalable applications with modern AI capabilities baked in.</p>
+          <p>Whether you need a polished web app, a backend API, a smart AI integration, or research assistance — we've got the expertise and the track record to make it happen.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Tech Domains</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual reveal delay-2">
+          <div class="visual-card">
+            <div class="vc-header">
+              <span class="vc-dot red"></span>
+              <span class="vc-dot yellow"></span>
+              <span class="vc-dot green"></span>
+              <span class="vc-title">gvm_stack.config</span>
+            </div>
+            <pre class="vc-code"><span class="c-key">"team"</span>: <span class="c-str">"GVM Tech"</span>,
+<span class="c-key">"frontend"</span>: [<span class="c-str">"React.js"</span>],
+<span class="c-key">"backend"</span>: [<span class="c-str">"Node.js"</span>, <span class="c-str">"Django"</span>],
+<span class="c-key">"databases"</span>: [
+  <span class="c-str">"MongoDB"</span>,
+  <span class="c-str">"MySQL"</span>,
+  <span class="c-str">"PostgreSQL"</span>
+],
+<span class="c-key">"ai_ml"</span>: [<span class="c-str">"GenAI"</span>, <span class="c-str">"AutoML"</span>],
+<span class="c-key">"cloud"</span>: [<span class="c-str">"AWS"</span>, <span class="c-str">"GCP"</span>, <span class="c-str">"Azure"</span>],
+<span class="c-key">"status"</span>: <span class="c-green">"available"</span> <span class="cursor-blink">▌</span></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-label reveal">What We Do</div>
+      <h2 class="section-title centered reveal">Our <span class="gradient-text">Services</span></h2>
+      <p class="section-sub centered reveal">End-to-end development across the modern tech stack</p>
+
+      <div class="services-grid">
+
+        <!-- Frontend -->
+        <div class="service-card reveal">
+          <div class="sc-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m8 21 4-4 4 4"/><path d="M8 10l2.5 2.5L8 15"/><path d="M13 15h3"/></svg>
+          </div>
+          <h3>Frontend Development</h3>
+          <p>Pixel-perfect, performant UIs built with React.js. Responsive design, state management, and smooth user experiences from figma to deployment.</p>
+          <div class="sc-tags">
+            <span>React.js</span><span>Hooks</span><span>Tailwind</span><span>REST APIs</span>
+          </div>
+          <div class="sc-glow"></div>
+        </div>
+
+        <!-- Backend -->
+        <div class="service-card reveal delay-1">
+          <div class="sc-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12H19"/><path d="m12 5 7 7-7 7"/><circle cx="5" cy="12" r="2"/></svg>
+          </div>
+          <h3>Backend Engineering</h3>
+          <p>Scalable server-side systems with Node.js and Django. REST & GraphQL APIs, authentication, microservices, and robust business logic.</p>
+          <div class="sc-tags">
+            <span>Node.js</span><span>Django</span><span>Express</span><span>REST</span>
+          </div>
+          <div class="sc-glow"></div>
+        </div>
+
+        <!-- Databases -->
+        <div class="service-card reveal delay-2">
+          <div class="sc-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+          </div>
+          <h3>Database Solutions</h3>
+          <p>Schema design, query optimization, and full database management across SQL and NoSQL stacks. Reliable, fast, and secure data layers.</p>
+          <div class="sc-tags">
+            <span>MongoDB</span><span>MySQL</span><span>PostgreSQL</span>
+          </div>
+          <div class="sc-glow"></div>
+        </div>
+
+        <!-- AI/ML -->
+        <div class="service-card reveal featured">
+          <div class="featured-badge">⚡ Most Popular</div>
+          <div class="sc-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7z"/><path d="M10 21h4"/><path d="M12 17v4"/></svg>
+          </div>
+          <h3>AI / ML Integration</h3>
+          <p>From Generative AI chatbots to custom model training — we integrate AI into your workflow. Also supporting academic assignments, mini-projects, and research assistance.</p>
+          <div class="sc-tags">
+            <span>Generative AI</span><span>Automation</span><span>Model Training</span><span>Research</span>
+          </div>
+          <div class="sc-glow"></div>
+        </div>
+
+        <!-- Cloud -->
+        <div class="service-card reveal delay-1">
+          <div class="sc-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg>
+          </div>
+          <h3>Cloud Deployment</h3>
+          <p>Deploy, scale, and monitor your application on AWS, GCP, or Azure. CI/CD pipelines, containerization, and infrastructure as code.</p>
+          <div class="sc-tags">
+            <span>AWS</span><span>GCP</span><span>Azure</span><span>Docker</span>
+          </div>
+          <div class="sc-glow"></div>
+        </div>
+
+        <!-- Full Project -->
+        <div class="service-card reveal delay-2">
+          <div class="sc-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>Full-Stack Projects</h3>
+          <p>End-to-end product development — from wireframing to launch. We handle the entire stack so you can focus on your business goals.</p>
+          <div class="sc-tags">
+            <span>Full Stack</span><span>SaaS</span><span>MVPs</span><span>Consulting</span>
+          </div>
+          <div class="sc-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY US ===================== -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="section-label reveal">Our Edge</div>
+      <h2 class="section-title centered reveal">Why Choose <span class="gradient-text">GVM Tech?</span></h2>
+
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon">🚀</div>
+          <h4>Fast Delivery</h4>
+          <p>We move quickly without cutting corners. Agile sprints, clear milestones, and on-time delivery every time.</p>
+        </div>
+        <div class="why-card reveal delay-1">
+          <div class="why-icon">🎯</div>
+          <h4>Tailored Solutions</h4>
+          <p>No copy-paste work. Every project is scoped, designed, and built specifically for your requirements.</p>
+        </div>
+        <div class="why-card reveal delay-2">
+          <div class="why-icon">🤖</div>
+          <h4>AI-First Mindset</h4>
+          <p>We bring AI into every possible layer — smarter backends, intelligent UIs, automated workflows.</p>
+        </div>
+        <div class="why-card reveal delay-1">
+          <div class="why-icon">🔒</div>
+          <h4>Secure & Scalable</h4>
+          <p>Production-grade code with security best practices, scalable architecture, and clean documentation.</p>
+        </div>
+        <div class="why-card reveal delay-2">
+          <div class="why-icon">💬</div>
+          <h4>Clear Communication</h4>
+          <p>Regular updates, responsive support, and full transparency at every stage of the project.</p>
+        </div>
+        <div class="why-card reveal delay-3">
+          <div class="why-icon">🎓</div>
+          <h4>Academic Support</h4>
+          <p>Specialized in academic projects, research assistance, mini-projects, and AI/ML assignments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label reveal">Get In Touch</div>
+      <h2 class="section-title centered reveal">Let's Build Something<br /><span class="gradient-text">Together</span></h2>
+      <p class="section-sub centered reveal">Have a project in mind? Reach out and let's talk.</p>
+
+      <div class="contact-grid">
+        <!-- Phone -->
+        <a href="tel:+919182137130" class="contact-card reveal">
+          <div class="cc-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 5.55 5.55l.61-.61a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7 2 2 0 0 1 1.72 2z"/></svg>
+          </div>
+          <div class="cc-body">
+            <span class="cc-label">Phone</span>
+            <span class="cc-value">+91 9182137130</span>
+          </div>
+          <div class="cc-arrow">→</div>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:gvmtech3@gmail.com" class="contact-card reveal delay-1">
+          <div class="cc-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <div class="cc-body">
+            <span class="cc-label">Email</span>
+            <span class="cc-value">gvmtech3@gmail.com</span>
+          </div>
+          <div class="cc-arrow">→</div>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/919182137130?text=Hi%20GVM%20Tech%2C%20I%20am%20interested%20in%20your%20services!" target="_blank" rel="noopener" class="contact-card reveal delay-2">
+          <div class="cc-icon whatsapp">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.526 5.845L.057 23.428a.5.5 0 0 0 .515.572l5.737-1.503A11.935 11.935 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.917a9.887 9.887 0 0 1-5.034-1.379l-.361-.214-3.735.978.997-3.646-.235-.374A9.861 9.861 0 0 1 2.083 12C2.083 6.51 6.51 2.083 12 2.083S21.917 6.51 21.917 12 17.49 21.917 12 21.917z"/></svg>
+          </div>
+          <div class="cc-body">
+            <span class="cc-label">WhatsApp</span>
+            <span class="cc-value">Chat with us now</span>
+          </div>
+          <div class="cc-arrow">→</div>
+        </a>
+      </div>
+
+      <!-- Big CTA -->
+      <div class="contact-cta reveal">
+        <a href="mailto:gvmtech3@gmail.com" class="btn btn-primary btn-large">
+          <span>Send Us an Email</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>GVM<span class="logo-accent">Tech</span><span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-copy">© 2025 GVM Tech. Built with passion & code.</p>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
